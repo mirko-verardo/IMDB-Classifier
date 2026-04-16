@@ -1,0 +1,8 @@
+*.env
+*.code-workspace
+.venv/
+.venv-*/
+.vscode/
+__pycache__/
+cache-imdb/
+*.docx

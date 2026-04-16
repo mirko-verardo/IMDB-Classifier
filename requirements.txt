@@ -1,0 +1,14 @@
+transformers==5.5.4
+torch==2.11.0
+datasets==4.8.4
+numpy==2.4.4
+wordcloud==1.9.6
+matplotlib==3.10.8
+scikit-learn==1.8.0
+pandas==3.0.2
+# for Google LLM
+python-dotenv==1.2.2
+pydantic==2.13.0
+langchain==1.2.13
+langchain-core==1.2.23
+langchain-google-genai==4.2.1
